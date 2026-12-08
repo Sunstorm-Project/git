@@ -1,0 +1,18 @@
+# Package traits — git
+# Version control; many subcommands, threaded pack-objects.
+# Large binary — code layout matters.  Crypto delegated to openssl.
+#
+# git is at level 6 in the DAG (well after gzip at level 1) — use gzip
+# compression for the .pkg artifact.
+compression=gz
+
+workload_profileable=yes
+loop_heavy=no
+threads_self_managed=yes
+alias_clean=no
+alignment_clean=no
+strict_fp=no
+mp_candidate=no
+large_locality_sensitive=yes
+vis_beneficial=no
+expected_outputs=binary,data,man
