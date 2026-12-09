@@ -85,7 +85,8 @@ NO_MKDTEMP =
 NO_REGEX = YesPlease
 NO_MSGFMT_EXTENDED_OPTIONS = YesPlease
 HAVE_DEV_TTY = YesPlease
-CC_LD_DYNPATH = -R
+# Shared linker flags already set the target runtime path.
+CC_LD_DYNPATH =
 NEEDS_RESOLV = YesPlease
 NO_IPV6 = YesPlease
 NO_SOCKADDR_STORAGE =
