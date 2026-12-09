@@ -2,7 +2,7 @@ PKG_CODE="SSTgit"
 VERSION="2.53.0"
 URL="https://www.kernel.org/pub/software/scm/git/git-2.53.0.tar.gz"
 URL_MAN="https://www.kernel.org/pub/software/scm/git/git-manpages-2.53.0.tar.gz"
-SHA256=""
+SHA256="429dc0f5fe5f14109930cdbbb588c5d6ef5b8528910f0d738040744bebdc6275"
 SHA256_MAN=""
 
 build_git() {
