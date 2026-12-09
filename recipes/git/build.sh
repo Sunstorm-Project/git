@@ -3,7 +3,7 @@ VERSION="2.53.0"
 URL="https://www.kernel.org/pub/software/scm/git/git-2.53.0.tar.gz"
 URL_MAN="https://www.kernel.org/pub/software/scm/git/git-manpages-2.53.0.tar.gz"
 SHA256="429dc0f5fe5f14109930cdbbb588c5d6ef5b8528910f0d738040744bebdc6275"
-SHA256_MAN=""
+SHA256_MAN="4954390466c125e82dce4a978dd1dadda13a916564d908cfdbd319f2e174a8ae"
 
 build_git() {
     banner "Building: git ${VERSION}"
@@ -12,8 +12,8 @@ build_git() {
 
     download "${URL}" "${SOURCES}/git-${VERSION}.tar.gz"
     download "${URL_MAN}" "${SOURCES}/git-manpages-${VERSION}.tar.gz"
-    verify_sha256 "${SOURCES}/git-${VERSION}.tar.gz" "${SHA256}"
-    verify_sha256 "${SOURCES}/git-manpages-${VERSION}.tar.gz" "${SHA256_MAN}"
+    verify_sha256 "${SOURCES}/git-${VERSION}.tar.gz" "${SHA256}" || return 1
+    verify_sha256 "${SOURCES}/git-manpages-${VERSION}.tar.gz" "${SHA256_MAN}" || return 1
     cd "$WORK" && tar xf "${SOURCES}/git-${VERSION}.tar.gz"
 
     cd "${WORK}/git-${VERSION}"

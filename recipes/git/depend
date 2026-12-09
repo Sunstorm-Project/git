@@ -6,3 +6,4 @@ P SSTcurl   Command line URL transfer tool
 P SSTexpat  XML parsing library
 P SSTliconv Character encoding conversion library
 P SSTperl   Perl programming language
+P SSTbash   GNU Bourne Again Shell
