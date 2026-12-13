@@ -1,9 +1,9 @@
 PKG_CODE="SSTgit"
-VERSION="2.53.0"
-URL="https://www.kernel.org/pub/software/scm/git/git-2.53.0.tar.gz"
-URL_MAN="https://www.kernel.org/pub/software/scm/git/git-manpages-2.53.0.tar.gz"
-SHA256="429dc0f5fe5f14109930cdbbb588c5d6ef5b8528910f0d738040744bebdc6275"
-SHA256_MAN="4954390466c125e82dce4a978dd1dadda13a916564d908cfdbd319f2e174a8ae"
+VERSION="2.53.1"
+URL="https://www.kernel.org/pub/software/scm/git/git-2.53.1.tar.gz"
+URL_MAN="https://www.kernel.org/pub/software/scm/git/git-manpages-2.53.1.tar.gz"
+SHA256="80ced350b44beb50218d6f3546928a39c9b8d832fa484e3fcb9afcad702ae691"
+SHA256_MAN="dbbf58efd184394fc06a15d8a30a7d3790ea17298302ea5bbe38aaf930b9f542"
 
 build_git() {
     banner "Building: git ${VERSION}"
